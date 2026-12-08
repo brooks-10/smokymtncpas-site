@@ -936,6 +936,15 @@ section .wrap > h3 + p{margin-top:0;}
 }
 .section-dark .tax-hero-note,.section-dark .small{color:#e7efe6;}
 .adv-hero h1{font-size:clamp(2.5rem,5.2vw,4.4rem);max-width:18ch;}
+.hero-with-advisor > div{min-width:0;}
+.hero.adv-hero p.adv-trust{
+  color:#fffaf2;
+  font-weight:600;
+  font-size:15.5px;
+  line-height:1.5;
+  margin:18px 0 0;
+  max-width:38em;
+}
 .grid-fixed-2{grid-template-columns:repeat(2,minmax(0,1fr));}
 @media (max-width:720px){.grid-fixed-2{grid-template-columns:1fr;}}
 .hero-with-advisor{
