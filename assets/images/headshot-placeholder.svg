@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
-  <rect width="240" height="240" fill="#D9D7D1"/>
-  <circle cx="120" cy="92" r="40" fill="#A3A19A"/>
-  <path d="M44 236c4-48 36-74 76-74s72 26 76 74z" fill="#A3A19A"/>
-  <g>
-    <rect x="62" y="182" width="116" height="34" rx="6" fill="#EFEDE8" stroke="#8A8880" stroke-width="1.5" stroke-dasharray="5 4"/>
-    <text x="120" y="205" font-family="'IBM Plex Sans',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#4F4D48" text-anchor="middle">HEADSHOT</text>
-  </g>
-</svg>
