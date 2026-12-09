@@ -1047,6 +1047,7 @@ section .wrap > h3 + p{margin-top:0;}
   background:radial-gradient(ellipse 70% 46% at 50% 42%, rgba(255,255,255,.5), rgba(255,255,255,0) 70%);
 }
 .about-team > .wrap{position:relative;z-index:1;padding-top:8px;padding-bottom:36px;}
+.about-team h2{font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1.15;text-wrap:balance;}
 .about-team .person{
   --team-accent:#C4622D;
   --team-nudge:-16px;
