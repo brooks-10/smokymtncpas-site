@@ -945,6 +945,18 @@ section .wrap > h3 + p{margin-top:0;}
 .lc-ico{width:76px;height:76px;position:relative;z-index:2;}
 .lc-ridge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:44px;}
 
+/* Case study listing filters. [hidden] must beat .lc-card{display:flex}. */
+.cs-filters{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px;}
+.cs-filter{
+  font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.02em;
+  background:transparent;color:var(--ink);border:1px solid var(--line);
+  border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer;
+}
+.cs-filter:hover{border-color:var(--maple);color:var(--maple-deep);}
+.cs-filter.is-active{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+.cs-filter:focus-visible{outline:3px solid var(--maple-ink);outline-offset:2px;}
+.lc-card[hidden]{display:none !important;}
+
 /* Quiet router: sends return-only visitors to /tax/ without giving tax the homepage lead. */
 .tax-router{margin:26px 0 4px;padding:15px 20px;background:var(--mist,#F1ECE1);border-left:3px solid var(--maple,#C4622D);border-radius:0 8px 8px 0;}
 .tax-router p{margin:0;font-size:15.5px;}
