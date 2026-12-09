@@ -847,6 +847,66 @@ article{max-width:760px;margin:0 auto;padding:48px 24px;box-sizing:content-box;}
 #pricing .checklist + p{margin-top:6px;}
 section .wrap > h3 + p{margin-top:0;}
 
+/* Pricing "what's included" skim layout. Scoped to #included. */
+#included > .wrap > h3{margin-top:40px;}
+#included > .wrap > h3:first-of-type{margin-top:0;}
+#included .include-board{display:flex;flex-direction:column;gap:12px;margin:0 0 16px;}
+#included .include-group{
+  display:grid;grid-template-columns:minmax(168px,230px) minmax(0,1fr);gap:8px 28px;align-items:start;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 20px;box-shadow:var(--shadow-sm);
+}
+#included .include-group h4{
+  margin:0;padding-top:2px;
+  font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:.01em;
+  line-height:1.3;color:var(--pine);
+}
+#included .include-group ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;}
+#included .include-group li{
+  position:relative;margin:0;padding-left:16px;
+  font-size:16.5px;line-height:1.45;color:var(--ink);
+}
+#included .include-group li::before{
+  content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;
+  background:var(--pine);
+}
+#included .include-group li span{color:var(--muted);font-weight:400;}
+#included .price-notes{
+  margin:0 0 8px;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);
+}
+#included .price-notes > div{
+  display:grid;grid-template-columns:minmax(168px,230px) minmax(0,1fr);gap:4px 24px;align-items:baseline;
+  padding:14px 18px;border-top:1px solid var(--line);
+}
+#included .price-notes > div:first-child{border-top:0;}
+#included .price-notes dt{margin:0;font-size:16.5px;font-weight:700;color:var(--ink);}
+#included .price-notes dd{margin:0;font-size:16.5px;line-height:1.45;color:var(--muted);}
+#included .price-addons{margin-top:4px;grid-template-columns:repeat(3,minmax(0,1fr));}
+#included .addon-card{padding:18px 18px 16px;}
+#included .addon-card h4{margin:0 0 6px;font-size:18px;color:var(--ink);}
+#included .addon-card p{margin:0;font-size:16px;line-height:1.45;color:var(--muted);}
+#included .price-limit{margin:24px 0 20px;font-size:16.5px;line-height:1.5;color:var(--ink);}
+#included .guarantee-callout{
+  background:var(--ink);color:#FAF6EE;
+  border-radius:var(--radius);border-left:6px solid var(--maple);
+  padding:26px 28px;box-shadow:var(--shadow-md);margin:4px 0 8px;
+}
+#included .guarantee-callout h3{
+  margin:0 0 8px;color:#FAF6EE;font-size:clamp(1.45rem,2.2vw,1.85rem);line-height:1.15;
+}
+#included .guarantee-callout p{margin:0;color:#ECEFE8;font-size:17px;line-height:1.5;max-width:68ch;}
+#included .price-fit{max-width:68ch;}
+@media (max-width:800px){
+  #included .price-addons{grid-template-columns:1fr;}
+}
+@media (max-width:720px){
+  #included .include-group,
+  #included .price-notes > div{grid-template-columns:1fr;gap:8px;}
+  #included .include-group{padding:16px;}
+  #included .guarantee-callout{padding:22px 18px;}
+}
+
 /* ------------------------------------------------------------------ */
 /* Learning Center article tiles (v15) - image-topped cards, squarer  */
 /* than the old text rectangles. Photos self-hosted from the on-brand  */
