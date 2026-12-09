@@ -1003,3 +1003,90 @@ section .wrap > h3 + p{margin-top:0;}
 .cfo-callout h2{margin:0 0 .35em;}
 .cfo-callout p:last-child{margin-bottom:0;}
 @media (max-width:720px){.cfo-callout{padding:22px 18px;}}
+
+/* About team. Scoped so the circular .headshot on other pages stays put.
+   Photos stay near source width (Brooks 460, Caroline 422, Tab 500).
+   Light field: sage at the ridgeline fades through to the same mist as the
+   next section, so there is no hard edge above the bottom mountains. */
+.about-team{
+  --ridge-top:clamp(84px,13vw,148px);
+  --ridge-bot:clamp(72px,11vw,128px);
+  --ridge-overlap:48px;
+  position:relative;z-index:2;overflow:visible;
+  margin-top:calc(var(--ridge-overlap) * -1);
+  margin-bottom:-20px;
+  padding-top:var(--ridge-top);
+  padding-bottom:var(--ridge-bot);
+  background:linear-gradient(180deg,#E4EDE7 0%,#F3F6F3 46%,#F6F7F4 78%,#ECEFE8 100%);
+  color:#1F2A24;
+}
+.about-ridges{position:absolute;left:0;right:0;z-index:2;line-height:0;pointer-events:none;}
+.about-ridges-top{top:0;}
+.about-ridges-bottom{bottom:0;}
+.about-ridges svg{display:block;width:100%;height:var(--ridge-top);}
+.about-ridges-bottom svg{height:var(--ridge-bot);}
+.about-ridges-top .ridge-far{fill:#C5D6CE;}
+.about-ridges-top .ridge-mid{fill:#8AABA0;}
+.about-ridges-top .ridge-near{fill:#4F7A68;}
+.about-ridges-top .ridge-ground{fill:#E4EDE7;}
+.about-ridges-bottom .ridge-far{fill:#6E9486;}
+.about-ridges-bottom .ridge-mid{fill:#8FADA1;}
+.about-ridges-bottom .ridge-near{fill:#B7CBC3;}
+.about-ridges-bottom .ridge-ground{fill:#ECEFE8;}
+.about-mist{
+  position:absolute;inset:0;
+  z-index:0;pointer-events:none;opacity:.2;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 62%,transparent 92%);
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 62%,transparent 92%);
+}
+.about-mist svg{display:block;width:100%;height:100%;}
+.about-mist .haze-far{fill:#7FA898;}
+.about-mist .haze-near{fill:#9BBFB0;}
+.about-fog{
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse 70% 46% at 50% 42%, rgba(255,255,255,.5), rgba(255,255,255,0) 70%);
+}
+.about-team > .wrap{position:relative;z-index:1;padding-top:8px;padding-bottom:36px;}
+.about-team h2{font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1.15;text-wrap:balance;}
+.about-team .person{
+  --team-accent:#C4622D;
+  --team-nudge:-16px;
+  align-items:center;
+  flex-wrap:nowrap;
+  gap:56px;
+  margin:0 0 96px;
+}
+.about-team .person:nth-child(2){--team-accent:#2E5E4A;--team-nudge:16px;flex-direction:row-reverse;}
+.about-team .person:nth-child(3){--team-accent:#B8C7B4;--team-nudge:-18px;}
+.about-team .person:last-child{margin-bottom:8px;}
+.about-team .person > div{flex:1 1 0;min-width:0;max-width:38em;}
+.about-team .person > div > :first-child{margin-top:0;}
+.about-team picture{
+  display:block;flex:0 0 auto;width:min(100%,400px);margin:0;
+  background:#1B1C21;
+  border-radius:26px;
+  line-height:0;
+  box-shadow:
+    var(--team-nudge) 16px 0 0 var(--team-accent),
+    0 16px 36px rgba(31,42,36,.12);
+}
+.about-team .about-portrait{
+  width:100%;height:auto;aspect-ratio:4 / 5;object-fit:cover;object-position:center 42%;
+  border:0;border-radius:26px;box-shadow:none;background:#1B1C21;
+}
+.about-team .person-new{padding:0;}
+.about-team .person-focus{margin-top:4px;}
+@media (max-width:860px){
+  .about-team{--ridge-overlap:12px;}
+  .about-team .person,
+  .about-team .person:nth-child(2),
+  .about-team .person:nth-child(3){
+    --team-nudge:10px;
+    flex-direction:column;
+    align-items:center;
+    gap:22px;
+    margin-bottom:64px;
+  }
+  .about-team picture{width:min(100%,400px);}
+  .about-team .person > div{width:100%;max-width:40em;}
+}
