@@ -1016,7 +1016,7 @@ section .wrap > h3 + p{margin-top:0;}
   margin:0 0 96px;
 }
 .about-team .person:nth-child(2){--team-accent:#2E5E4A;--team-nudge:16px;flex-direction:row-reverse;}
-.about-team .person:nth-child(3){--team-accent:#ECEFE8;--team-nudge:-16px;}
+.about-team .person:nth-child(3){--team-accent:#B8C7B4;--team-nudge:-18px;}
 .about-team .person:last-child{margin-bottom:8px;}
 .about-team .person > div{flex:1 1 0;min-width:0;max-width:38em;}
 .about-team .person > div > :first-child{margin-top:0;}
