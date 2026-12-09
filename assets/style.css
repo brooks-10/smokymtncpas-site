@@ -1181,9 +1181,10 @@ section .wrap > h3 + p{margin-top:0;}
 .qa-lab::after{
   content:"";
   position:absolute;left:0;right:0;bottom:0;z-index:0;pointer-events:none;
-  height:min(46%, 260px);
-  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 240' preserveAspectRatio='none'><path fill='%239BB8C4' fill-opacity='0.34' d='M0,128 C160,78 340,148 540,96 C760,40 940,132 1160,84 C1300,56 1380,96 1440,72 L1440,240 L0,240 Z'/><path fill='%237FA898' fill-opacity='0.32' d='M0,158 C220,112 400,176 640,136 C900,92 1080,164 1280,126 L1440,108 L1440,240 L0,240 Z'/><path fill='%23B8C7B4' fill-opacity='0.72' d='M0,186 C180,166 360,206 560,178 C800,146 1000,198 1220,168 L1440,152 L1440,240 L0,240 Z'/></svg>");
+  height:78%;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 640' preserveAspectRatio='none'><path fill='%239BB8C4' fill-opacity='0.5' d='M0,300 C180,150 340,230 540,170 C760,100 960,240 1180,150 C1320,100 1390,160 1440,120 L1440,640 L0,640 Z'/><path fill='%236E9486' fill-opacity='0.38' d='M0,390 C200,250 420,340 660,280 C920,210 1120,360 1340,270 L1440,240 L1440,640 L0,640 Z'/><path fill='%23B8C7B4' fill-opacity='0.85' d='M0,500 C220,410 440,540 700,460 C980,370 1180,520 1440,430 L1440,640 L0,640 Z'/></svg>");
   background-repeat:no-repeat;
+  background-position:center bottom;
   background-size:100% 100%;
 }
 .qa-ridge{position:absolute;left:0;right:0;top:0;height:64px;pointer-events:none;z-index:0;opacity:.72;}
@@ -1203,7 +1204,7 @@ section .wrap > h3 + p{margin-top:0;}
   width:7px;height:7px;border-radius:50%;background:#2E5E4A;
 }
 .qa-lab a{font-weight:600;}
-.qa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.qa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;}
 .qa-card{
   position:relative;
   background:#fff;border:1px solid #D5E0D8;border-radius:14px;
@@ -1223,8 +1224,8 @@ section .wrap > h3 + p{margin-top:0;}
 .qa-note{max-width:760px;margin-top:28px;}
 .qa-note .author-box{background:#fff;border-left:3px solid #C4622D;}
 @media (max-width:800px){
-  .qa-grid{grid-template-columns:1fr;}
-  .qa-lab::after{height:min(32%, 200px);}
+  .qa-grid{grid-template-columns:1fr;gap:18px;}
+  .qa-lab::after{height:70%;}
 }
 @media (prefers-reduced-motion:no-preference){
   .qa-card{transition:transform .18s ease, box-shadow .18s ease;}
