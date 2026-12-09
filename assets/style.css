@@ -1003,3 +1003,22 @@ section .wrap > h3 + p{margin-top:0;}
 .cfo-callout h2{margin:0 0 .35em;}
 .cfo-callout p:last-child{margin-bottom:0;}
 @media (max-width:720px){.cfo-callout{padding:22px 18px;}}
+
+/* About team portraits. Scoped to /about/ so the small circular .headshot
+   used on other pages stays as it is. Frame is 4:5 and capped near the
+   source width (Brooks 460, Caroline 422, Tab 500) so the photos stay sharp. */
+.about-team .person{align-items:flex-start;flex-wrap:nowrap;gap:var(--sp-4);margin-bottom:var(--sp-5);}
+.about-team .person > div{flex:1 1 0;min-width:0;}
+.about-team picture{display:block;flex:0 0 auto;width:min(100%,400px);margin:0;}
+.about-team .about-portrait{
+  width:100%;height:auto;aspect-ratio:4 / 5;object-fit:cover;object-position:center center;
+  border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow-md);
+}
+.about-team .person-new{padding:0;}
+@media (max-width:980px){
+  .about-team picture{width:min(100%,320px);}
+}
+@media (max-width:760px){
+  .about-team .person{flex-direction:column;}
+  .about-team picture{width:min(100%,420px);}
+}
