@@ -42,7 +42,7 @@
     var items = [];
 
     // Grouped content - stagger within the group (60ms per item).
-    var groups = document.querySelectorAll(".grid, .step-list, .hero-trustline");
+    var groups = document.querySelectorAll(".grid, .step-list, .hero-trustline, .journey, .process-faq");
     groups.forEach(function (group) {
       var children = group.querySelectorAll(":scope > *");
       children.forEach(function (el, i) {
