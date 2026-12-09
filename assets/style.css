@@ -1004,21 +1004,47 @@ section .wrap > h3 + p{margin-top:0;}
 .cfo-callout p:last-child{margin-bottom:0;}
 @media (max-width:720px){.cfo-callout{padding:22px 18px;}}
 
-/* About team portraits. Scoped to /about/ so the small circular .headshot
-   used on other pages stays as it is. Frame is 4:5 and capped near the
-   source width (Brooks 460, Caroline 422, Tab 500) so the photos stay sharp. */
-.about-team .person{align-items:flex-start;flex-wrap:nowrap;gap:var(--sp-4);margin-bottom:var(--sp-5);}
-.about-team .person > div{flex:1 1 0;min-width:0;}
-.about-team picture{display:block;flex:0 0 auto;width:min(100%,400px);margin:0;}
+/* About team. Scoped so the circular .headshot on other pages stays put.
+   Photos stay near source width (Brooks 460, Caroline 422, Tab 500). */
+.about-team{padding-top:clamp(36px, 5vw, 56px);padding-bottom:clamp(40px, 6vw, 64px);}
+.about-team .person{
+  --team-accent:#C4622D;
+  --team-nudge:-16px;
+  align-items:center;
+  flex-wrap:nowrap;
+  gap:56px;
+  margin:0 0 96px;
+}
+.about-team .person:nth-child(2){--team-accent:#2E5E4A;--team-nudge:16px;flex-direction:row-reverse;}
+.about-team .person:nth-child(3){--team-accent:#ECEFE8;--team-nudge:-16px;}
+.about-team .person:last-child{margin-bottom:8px;}
+.about-team .person > div{flex:1 1 0;min-width:0;max-width:38em;}
+.about-team .person > div > :first-child{margin-top:0;}
+.about-team picture{
+  display:block;flex:0 0 auto;width:min(100%,400px);margin:0;
+  background:#1B1C21;
+  border-radius:26px;
+  line-height:0;
+  box-shadow:
+    var(--team-nudge) 16px 0 0 var(--team-accent),
+    0 16px 36px rgba(31,42,36,.12);
+}
 .about-team .about-portrait{
-  width:100%;height:auto;aspect-ratio:4 / 5;object-fit:cover;object-position:center center;
-  border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow-md);
+  width:100%;height:auto;aspect-ratio:4 / 5;object-fit:cover;object-position:center 42%;
+  border:0;border-radius:26px;box-shadow:none;background:#1B1C21;
 }
 .about-team .person-new{padding:0;}
-@media (max-width:980px){
-  .about-team picture{width:min(100%,320px);}
-}
-@media (max-width:760px){
-  .about-team .person{flex-direction:column;}
-  .about-team picture{width:min(100%,420px);}
+.about-team .person-focus{margin-top:4px;}
+@media (max-width:860px){
+  .about-team .person,
+  .about-team .person:nth-child(2),
+  .about-team .person:nth-child(3){
+    --team-nudge:10px;
+    flex-direction:column;
+    align-items:center;
+    gap:22px;
+    margin-bottom:64px;
+  }
+  .about-team picture{width:min(100%,400px);}
+  .about-team .person > div{width:100%;max-width:40em;}
 }
