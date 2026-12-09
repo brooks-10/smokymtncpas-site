@@ -1075,6 +1075,7 @@ section .wrap > h3 + p{margin-top:0;}
   border:0;border-radius:26px;box-shadow:none;background:#1B1C21;
 }
 .about-team .person-new{padding:0;}
+#tab-statum{scroll-margin-top:160px;}
 .about-team .person-focus{margin-top:4px;}
 @media (max-width:860px){
   .about-team{--ridge-overlap:12px;}
