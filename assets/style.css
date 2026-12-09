@@ -847,15 +847,28 @@ article{max-width:760px;margin:0 auto;padding:48px 24px;box-sizing:content-box;}
 #pricing .checklist + p{margin-top:6px;}
 section .wrap > h3 + p{margin-top:0;}
 
-/* Pricing "what's included" skim layout. Scoped to #included. */
+/* Pricing "what's included" skim layout. Scoped to #included.
+   Global `article` rules (max-width 760px, margin auto) must not apply here:
+   they shrink-wrap flex children and stagger the rows. */
+#included{--include-label:230px;}
 #included > .wrap > h3{margin-top:40px;}
 #included > .wrap > h3:first-of-type{margin-top:0;}
-#included .include-board{display:flex;flex-direction:column;gap:12px;margin:0 0 16px;}
-#included .include-group{
-  display:grid;grid-template-columns:minmax(168px,230px) minmax(0,1fr);gap:8px 28px;align-items:start;
-  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
-  padding:16px 20px;box-shadow:var(--shadow-sm);
+#included article{
+  max-width:none;width:auto;margin:0;box-sizing:border-box;
 }
+#included article p,#included article li{max-width:none;}
+#included .include-board{
+  margin:0 0 16px;width:100%;
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);
+}
+#included .include-group{
+  display:grid;grid-template-columns:var(--include-label) minmax(0,1fr);
+  gap:8px 24px;align-items:start;
+  padding:16px 18px;border-top:1px solid var(--line);
+  width:100%;box-sizing:border-box;
+}
+#included .include-group:first-child{border-top:0;}
 #included .include-group h4{
   margin:0;padding-top:2px;
   font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:.01em;
@@ -876,7 +889,7 @@ section .wrap > h3 + p{margin-top:0;}
   border-radius:var(--radius);box-shadow:var(--shadow-sm);
 }
 #included .price-notes > div{
-  display:grid;grid-template-columns:minmax(168px,230px) minmax(0,1fr);gap:4px 24px;align-items:baseline;
+  display:grid;grid-template-columns:var(--include-label) minmax(0,1fr);gap:4px 24px;align-items:baseline;
   padding:14px 18px;border-top:1px solid var(--line);
 }
 #included .price-notes > div:first-child{border-top:0;}
