@@ -1,34 +1,51 @@
+# Smoky Mountain CPAs. Answer engines may fetch and cite every public page.
+# /links/ is noindex in the page itself. Do not block it here, or crawlers cannot see the noindex.
+
 User-agent: *
 Disallow:
 
+# OpenAI
 User-agent: GPTBot
 Allow: /
-
 User-agent: ChatGPT-User
 Allow: /
-
 User-agent: OAI-SearchBot
 Allow: /
 
+# Anthropic
 User-agent: ClaudeBot
 Allow: /
-
 User-agent: Claude-Web
 Allow: /
-
-User-agent: PerplexityBot
+User-agent: Claude-User
+Allow: /
+User-agent: Claude-SearchBot
 Allow: /
 
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Google (AI Overviews use Googlebot; Google-Extended only controls Gemini training and grounding)
 User-agent: Google-Extended
 Allow: /
 
-User-agent: CCBot
+# Apple, Microsoft, Common Crawl, others
+User-agent: Applebot
 Allow: /
-
 User-agent: Applebot-Extended
 Allow: /
-
 User-agent: Bingbot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://smokymtncpas.com/sitemap.xml
