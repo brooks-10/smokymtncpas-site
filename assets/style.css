@@ -1164,3 +1164,75 @@ section .wrap > h3 + p{margin-top:0;}
   .about-team picture{width:min(100%,400px);}
   .about-team .person > div{width:100%;max-width:40em;}
 }
+
+/* Answer cards. Soft ridge field, white cards. Mountains sit behind the type. */
+.qa-lab{
+  position:relative;
+  background:linear-gradient(180deg, #F7F8F6 0%, #E7F0EB 46%, #D5E4DC 100%);
+  color:#1F2A24;
+  padding:clamp(64px, 8vw, 92px) 0 clamp(48px, 6vw, 72px);
+  overflow:hidden;
+}
+.qa-lab::before{
+  content:"";
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse 90% 42% at 50% 0%, rgba(255,255,255,.62), rgba(255,255,255,0) 72%);
+}
+.qa-lab::after{
+  content:"";
+  position:absolute;left:0;right:0;bottom:0;z-index:0;pointer-events:none;
+  height:min(46%, 260px);
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 240' preserveAspectRatio='none'><path fill='%239BB8C4' fill-opacity='0.34' d='M0,128 C160,78 340,148 540,96 C760,40 940,132 1160,84 C1300,56 1380,96 1440,72 L1440,240 L0,240 Z'/><path fill='%237FA898' fill-opacity='0.32' d='M0,158 C220,112 400,176 640,136 C900,92 1080,164 1280,126 L1440,108 L1440,240 L0,240 Z'/><path fill='%23B8C7B4' fill-opacity='0.72' d='M0,186 C180,166 360,206 560,178 C800,146 1000,198 1220,168 L1440,152 L1440,240 L0,240 Z'/></svg>");
+  background-repeat:no-repeat;
+  background-size:100% 100%;
+}
+.qa-ridge{position:absolute;left:0;right:0;top:0;height:64px;pointer-events:none;z-index:0;opacity:.72;}
+.qa-ridge svg{display:block;width:100%;height:100%;}
+.qa-ridge .far{fill:#B8C7B4;}
+.qa-ridge .near{fill:#8AABA0;opacity:.55;}
+.qa-lab > .wrap{position:relative;z-index:1;}
+.qa-lab h2{
+  font-size:clamp(1.35rem, 2.1vw, 1.7rem);
+  line-height:1.2;margin:0 0 .45em;text-wrap:balance;
+}
+.qa-lead{font-weight:600;font-size:1.05rem;line-height:1.4;margin:0 0 .75em;}
+.qa-lab .qa-grid ul{margin:0;padding:0;list-style:none;}
+.qa-lab .qa-grid li{position:relative;margin:0 0 .5em;padding-left:1.05em;}
+.qa-lab .qa-grid li::before{
+  content:"";position:absolute;left:0;top:.55em;
+  width:7px;height:7px;border-radius:50%;background:#2E5E4A;
+}
+.qa-lab a{font-weight:600;}
+.qa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.qa-card{
+  position:relative;
+  background:#fff;border:1px solid #D5E0D8;border-radius:14px;
+  padding:22px 22px 16px;
+  box-shadow:0 10px 28px rgba(31,42,36,.06);
+}
+.qa-kicker{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
+.qa-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:44px;height:44px;padding:0 10px;border-radius:999px;
+  background:#F3E6DC;color:#AC521F;
+  font-family:var(--serif);font-weight:600;font-size:1.2rem;
+}
+.qa-ico{color:#C4622D;flex:0 0 auto;}
+.qa-related{margin-top:22px;padding-top:8px;font-size:15px;}
+.qa-related a{margin-right:.35em;}
+.qa-note{max-width:760px;margin-top:28px;}
+.qa-note .author-box{background:#fff;border-left:3px solid #C4622D;}
+@media (max-width:800px){
+  .qa-grid{grid-template-columns:1fr;}
+  .qa-lab::after{height:min(32%, 200px);}
+}
+@media (prefers-reduced-motion:no-preference){
+  .qa-card{transition:transform .18s ease, box-shadow .18s ease;}
+  .qa-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 16px 34px rgba(31,42,36,.1);
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .qa-card{transition:none;}
+}
