@@ -1,0 +1,110 @@
+name: IndexNow
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    name: Submit changed HTML to IndexNow
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: POST changed HTML URLs to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          import urllib.error
+          import urllib.request
+          from pathlib import Path
+
+          before = os.environ.get("BEFORE", "")
+          sha = os.environ.get("SHA") or "HEAD"
+          zero = "0000000000000000000000000000000000000000"
+
+          if before == zero or not before:
+              files = subprocess.check_output(
+                  ["git", "ls-tree", "-r", "--name-only", sha], text=True
+              ).splitlines()
+          else:
+              files = subprocess.check_output(
+                  ["git", "diff", "--name-only", "--diff-filter=ACMR", before, sha],
+                  text=True,
+              ).splitlines()
+
+          html_files = [path for path in files if path.endswith(".html")]
+          urls = []
+          for path in html_files:
+              rel = path.replace("\\", "/").lstrip("./")
+              if rel == "index.html":
+                  urls.append("https://smokymtncpas.com/")
+              elif rel.endswith("/index.html"):
+                  urls.append("https://smokymtncpas.com/" + rel[: -len("index.html")])
+              else:
+                  urls.append("https://smokymtncpas.com/" + rel)
+
+          # Preserve order, drop duplicates.
+          seen = set()
+          url_list = []
+          for url in urls:
+              if url not in seen:
+                  seen.add(url)
+                  url_list.append(url)
+
+          if not url_list:
+              print("No changed HTML files. Skipping IndexNow.")
+              raise SystemExit(0)
+
+          root = Path(".")
+          key_files = [
+              path
+              for path in root.iterdir()
+              if path.is_file() and re.fullmatch(r"[0-9a-fA-F]{8,128}\.txt", path.name)
+          ]
+          if len(key_files) != 1:
+              raise SystemExit(f"Expected one IndexNow key file at the site root, found {key_files}")
+          key_file = key_files[0]
+          key = key_file.read_text(encoding="utf-8").strip()
+          if not key:
+              raise SystemExit(f"IndexNow key file {key_file.name} is empty")
+
+          payload = {
+              "host": "smokymtncpas.com",
+              "key": key,
+              "keyLocation": f"https://smokymtncpas.com/{key_file.name}",
+              "urlList": url_list,
+          }
+          data = json.dumps(payload).encode("utf-8")
+          request = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=data,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          print(f"Submitting {len(url_list)} URL(s) to IndexNow")
+          for url in url_list:
+              print(url)
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  body = response.read().decode("utf-8", errors="replace")
+                  print(f"IndexNow response: {response.status}")
+                  if body.strip():
+                      print(body[:500])
+          except urllib.error.HTTPError as error:
+              detail = error.read().decode("utf-8", errors="replace")
+              raise SystemExit(f"IndexNow HTTP {error.code}: {detail[:500]}")
+          PY
