@@ -23,7 +23,7 @@
 - Retail, boutique and jewelry stores (inventory aware books, vendor and AP hygiene)
 - Contractors and trades (job cost visibility, owner draws)
 - Real estate investors (books tracked per property, so you know which doors make money)
-- Short term rental and cabin owners in Gatlinburg, Pigeon Forge and Sevierville (per cabin books, Airbnb payouts, Sevier County lodging tax)
+- Short term rental and cabin owners in Gatlinburg, Pigeon Forge, Sevierville, and Wears Valley (Sevier County), Townsend (Blount County), and Cosby (Cocke County), including owners who live out of state (per cabin books, Airbnb and Vrbo payouts, lodging tax confirmed for the county the cabin is actually in)
 
 ## Who we are for, and who we are not for
 - For: owner-run Shopify and ecommerce, retail and boutique, contractor and trades, real estate investor and short term rental businesses that have outgrown doing the books themselves or a high-volume online bookkeeping service.
@@ -322,6 +322,46 @@ Pigeon Forge cabin owners: per-cabin books that show which weeks and which cabin
 ### Sevierville Cabin Bookkeeping and Tax | Smoky Mountain CPAs
 https://smokymtncpas.com/sevierville-short-term-rental-cpa/
 Sevierville cabin owners, including multi-cabin and Douglas Lake hosts: per-cabin books, repairs versus improvements done right, one CPA-prepared return.
+
+### Cabin Bookkeeping for Short-Term Rentals
+https://smokymtncpas.com/cabin-bookkeeping/
+Separate books for each cabin. Airbnb, Vrbo, and property-manager payouts reconciled, including fees, refunds, and held tax. Monthly reports and a per-cabin profit and loss.
+
+### Out-of-State Smoky Mountain Cabin Owners
+https://smokymtncpas.com/out-of-state-cabin-owners/
+Bookkeeping and tax for owners who live outside Tennessee. No state income tax on wages. Sales and lodging taxes still apply where the cabin sits. Home-state reporting of rental income. Remote work from Knoxville.
+
+### Short-Term Rental FAQ
+https://smokymtncpas.com/short-term-rental-faq/
+Short answers on cabin books, lodging tax, the 7-day rule, and when a loss can offset W-2 wages and other active income.
+
+### Wears Valley Cabin Bookkeeping and Tax
+https://smokymtncpas.com/wears-valley-short-term-rental-cpa/
+Wears Valley is an unincorporated community in Sevier County. County lodging tax applies outside the city limits. No separate Wears Valley city rate is stated.
+
+### Townsend Cabin Bookkeeping and Tax
+https://smokymtncpas.com/townsend-short-term-rental-cpa/
+Townsend is in Blount County, not Sevier County. Per-cabin books. Local lodging tax is not stated. Confirm it with Blount County.
+
+### Cosby Cabin Bookkeeping and Tax
+https://smokymtncpas.com/cosby-short-term-rental-cpa/
+Cosby is in Cocke County, near the Sevier County line. Confirm the county from the address. No Cocke County lodging rate is stated.
+
+### STR Permits and Lodging-Tax Filing
+https://smokymtncpas.com/learning-center/str-permits-and-lodging-tax/
+Who files lodging tax for Gatlinburg, Pigeon Forge, Sevierville, and Sevier County, how often, and when a platform or property manager remits. Townsend and Cosby rates are not stated.
+
+### A Cabin's First Year
+https://smokymtncpas.com/learning-center/cabin-first-year/
+Closing costs, furnishing, startup costs, when cost segregation can make sense, and placing the cabin in service before December 31. No promised savings.
+
+### Cost Segregation for Cabins and Short-Term Rentals
+https://smokymtncpas.com/learning-center/cost-segregation-for-cabins/
+What a study is, the 5-, 7-, 15-, and 39-year classes, bonus depreciation (confirm the year's rate), Form 3115, recapture, and a hypothetical process example. The firm does not perform the engineering study.
+
+### The STR Loophole
+https://smokymtncpas.com/learning-center/str-loophole/
+An average stay of 7 days or less, material participation, and how a paper loss can offset W-2 wages, business income, and other active income. A long-term rental usually cannot. Hypothetical example. Results vary. Mostly a timing benefit because of recapture.
 
 ### Free Rental Property Bookkeeping Checklist
 https://smokymtncpas.com/rental-property-bookkeeping-checklist/
