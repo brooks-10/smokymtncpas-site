@@ -391,6 +391,8 @@ hr{border:none;border-top:1px solid var(--line);margin:var(--sp-4) 0;}
 .card:has(a):hover{transform:translateY(-3px);box-shadow:var(--shadow-md);}
 .card a{color:var(--maple-ink);font-weight:600;}
 .card a:hover{color:var(--pine);}
+.card a.btn{color:var(--cream);}
+.card a.btn:hover{color:#fff;}
 .section-dark .card{
   background:rgba(250,246,238,.06);border-color:rgba(250,246,238,.14);
   box-shadow:none;
