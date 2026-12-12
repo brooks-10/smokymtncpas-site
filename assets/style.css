@@ -391,6 +391,8 @@ hr{border:none;border-top:1px solid var(--line);margin:var(--sp-4) 0;}
 .card:has(a):hover{transform:translateY(-3px);box-shadow:var(--shadow-md);}
 .card a{color:var(--maple-ink);font-weight:600;}
 .card a:hover{color:var(--pine);}
+.card a.btn,.section-dark .card a.btn{color:var(--cream);}
+.card a.btn:hover,.section-dark .card a.btn:hover{color:#fff;}
 .section-dark .card{
   background:rgba(250,246,238,.06);border-color:rgba(250,246,238,.14);
   box-shadow:none;
@@ -435,6 +437,13 @@ hr{border:none;border-top:1px solid var(--line);margin:var(--sp-4) 0;}
   font-family:var(--serif);font-weight:600;font-size:clamp(2.4rem,7vw,3.4rem);line-height:1;
   color:var(--ink);opacity:.07;
   pointer-events:none;z-index:0;
+}
+/* A headed step already has a numbered circle. The ghost numeral is
+   sized for a one-line pain item and runs through the paragraph when
+   the step is taller than that. */
+.step-list .step:has(h3)::before,
+.step-list .step:has(h4)::before{
+  content:none;
 }
 
 table{
