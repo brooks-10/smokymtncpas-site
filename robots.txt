@@ -48,4 +48,15 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
+
+# Other answer engines
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
 Sitemap: https://smokymtncpas.com/sitemap.xml
