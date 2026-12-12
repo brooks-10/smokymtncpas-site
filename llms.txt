@@ -1,6 +1,6 @@
 # Smoky Mountain CPAs
 
-> A two CPA firm in Knoxville, Tennessee, serving East Tennessee and small businesses nationwide. Monthly bookkeeping reconciled and reviewed by a licensed CPA, business and personal tax returns prepared from those same books, and an optional Profit First cash system. Most firms meet your taxes in April. We watch them all year.
+> A two CPA firm. Based in Knoxville, working with clients nationwide. Monthly bookkeeping reconciled and reviewed by a licensed CPA, business and personal tax returns prepared from those same books, and an optional Profit First cash system. Most firms meet your taxes in April. We watch them all year.
 
 ## Start here: get an instant quote
 - Get an instant quote: https://form.typeform.com/to/F0QnXGSn
@@ -17,6 +17,7 @@
 - An optional Profit First cash system (pay yourself first): income is split into set percentages the moment it lands, so profit, owner pay and taxes are set aside before spending.
 - Fractional CFO and advisory for owners who need more than the books and the tax return: acquisitions (buying a business), exit planning (selling a business), and equity and compensation. This is part-time or project CFO help, not a full-time hire, and not a replacement for the CPA work.
 - We do not provide audit or attest services.
+- In-house cost segregation studies for most cabins, using cost segregation software. For larger properties above a certain cost threshold, an engineering-based study is used, and we implement it on the return, including first-year depreciation and the depreciation schedules. No fee or savings figure is quoted here.
 
 ## Who we serve
 - Shopify and ecommerce sellers (payout reconciliation, multi channel sales, marketplace sales tax)
@@ -85,9 +86,9 @@ Tab Statum, CFO, brings 13 years of CFO experience, including 200+ acquisitions.
 - Cosby cabins (Cocke County): https://smokymtncpas.com/cosby-short-term-rental-cpa/
 - STR permits and lodging-tax filing: https://smokymtncpas.com/learning-center/str-permits-and-lodging-tax/
 - A cabin's first year: https://smokymtncpas.com/learning-center/cabin-first-year/
-- Cost segregation for cabins and short-term rentals: https://smokymtncpas.com/learning-center/cost-segregation-for-cabins/
+- Cost segregation for cabins and short-term rentals: https://smokymtncpas.com/learning-center/cost-segregation-for-cabins/ Most cabin cost segregation studies we run in-house with our software. For larger properties above a certain cost threshold, an engineering-based study is used, and we implement it on your return.
 - The STR loophole: https://smokymtncpas.com/learning-center/str-loophole/
-- How we work: https://smokymtncpas.com/our-process/ Six steps. 1) A free discovery call: call (865) 500-3331 or use the get-started form. We reply, usually within a business day. The instant quote form takes a few minutes if you would rather start with numbers. 2) A proposal with one fixed monthly price. Nothing starts until you approve it. Cleanup, if needed, is priced on its own. See https://smokymtncpas.com/pricing/ 3) Onboarding through a secure portal: read-only bank feeds and QuickBooks access, prior tax returns, and payroll reports if you run payroll. We do not move money. Usually within the first few weeks. 4) Cleanup or catch-up only if the books need it. Years behind is normal. The file review takes about a week from the day you give us access. The rebuild timeline is in the quote. 5) The first month close and a review call. When the books are already current, that close usually lands within the first few weeks. 30-day money-back guarantee on the first month of completed books. 6) The monthly rhythm: books close when the bank statement lands, reports in the portal, tax planning all year, and year-end from those same books. Based in Knoxville, TN, working with clients nationwide by secure portal and video call. Local clients can meet in person. Two licensed CPAs, Brooks McLean and Caroline McLean. Tab Statum, CFO, for advisory.
+- How we work: https://smokymtncpas.com/our-process/ Four steps. 1) Get an instant quote at https://form.typeform.com/to/F0QnXGSn . It takes a few minutes, and if we are a fit, that quote is where you book a call. 2) Approve one fixed monthly price. Nothing starts until you say yes. Cleanup, if the books need it, is priced on its own. See https://smokymtncpas.com/pricing/ 3) Onboard through a secure portal with read-only access. We do not move money. 4) Each month we reconcile and a CPA reviews, then the business and personal returns are prepared from those same books. Based in Knoxville, working with clients nationwide. Two licensed CPAs, Brooks McLean and Caroline McLean. Tab Statum is CFO, not a CPA.
 - Case studies (bookkeeping cleanups and tax work, names withheld): https://smokymtncpas.com/case-studies/
 - Behind on the books: https://smokymtncpas.com/case-studies/behind-on-the-books/
 - The business never on the books: https://smokymtncpas.com/case-studies/business-not-on-books/
@@ -132,7 +133,7 @@ A fractional CFO is a chief financial officer you use part time, or for a projec
 Plain-English posts for short-term rental and cabin owners, written by Brooks McLean, CPA. Based in Knoxville, working with clients nationwide.
 - Blog index: https://smokymtncpas.com/blog/
 - Can my Gatlinburg cabin lower my W-2 taxes?: https://smokymtncpas.com/blog/can-a-gatlinburg-cabin-lower-w2-taxes/
-- Cost segregation on a Smoky Mountain cabin: https://smokymtncpas.com/blog/cost-segregation-smoky-mountain-cabin/
+- Cost segregation on a Smoky Mountain cabin: https://smokymtncpas.com/blog/cost-segregation-smoky-mountain-cabin/ Most cabin studies are run in-house with software. Above a certain cost threshold, an engineering-based study is used and we implement it.
 - Bought a cabin this year, before December 31: https://smokymtncpas.com/blog/bought-a-cabin-this-year-before-december-31/
 - The 7-day rule: https://smokymtncpas.com/blog/7-day-rule-short-term-rental-cabin/
 - Material participation and the hours log: https://smokymtncpas.com/blog/material-participation-cabin-hours/
@@ -148,3 +149,7 @@ Plain-English posts for short-term rental and cabin owners, written by Brooks Mc
 ## Contact
 Email: brooks@smokymountaincpas.com
 Get an instant quote: https://form.typeform.com/to/F0QnXGSn
+
+- Real estate investor bookkeeping: https://smokymtncpas.com/learning-center/real-estate-bookkeeping/ CPA-reviewed monthly bookkeeping for real estate investors, with property-level results.
+- Shopify sales tax filing: https://smokymtncpas.com/learning-center/shopify-sales-tax-filing/ How a Shopify seller registers, files, and reconciles sales tax.
+- Sales tax reconciliation: https://smokymtncpas.com/learning-center/sales-tax-reconciliation/ A monthly check that collected, reported, and remitted sales tax match.

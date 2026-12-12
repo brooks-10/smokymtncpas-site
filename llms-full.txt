@@ -1,6 +1,6 @@
 # Smoky Mountain CPAs
 
-> A two CPA firm in Knoxville, Tennessee, serving East Tennessee and small businesses nationwide. Monthly bookkeeping reconciled and reviewed by a licensed CPA, business and personal tax returns prepared from those same books, and an optional Profit First cash system. Most firms meet your taxes in April. We watch them all year.
+> A two CPA firm. Based in Knoxville, working with clients nationwide. Monthly bookkeeping reconciled and reviewed by a licensed CPA, business and personal tax returns prepared from those same books, and an optional Profit First cash system. Most firms meet your taxes in April. We watch them all year.
 
 ## Start here: get an instant quote
 - Get an instant quote: https://form.typeform.com/to/F0QnXGSn
@@ -177,7 +177,7 @@ Brooks and Caroline are licensed CPAs and KPMG alumni who built Smoky Mountain C
 
 ### How Working With Us Works | Smoky Mountain CPAs
 https://smokymtncpas.com/our-process/
-From a free discovery call to a monthly close: the six steps of working with Smoky Mountain CPAs. Knoxville, TN, serving clients nationwide.
+Four short steps from an instant quote to a monthly close. Nothing starts until you approve the price. Based in Knoxville, working with clients nationwide.
 
 ### Profit First Coaching for Small Business | Smoky Mountain CPAs
 https://smokymtncpas.com/profit-first/
@@ -277,7 +277,7 @@ Answers to what business owners ask before hiring us: pricing, taxes, the niches
 
 ### Get an Instant Quote | Smoky Mountain CPAs
 https://smokymtncpas.com/book/
-Get an instant quote for your books. Shopify, retail, and contractor bookkeeping. Knoxville, TN, serving clients nationwide.
+Get an instant quote for your books. Shopify, retail, and contractor bookkeeping. Based in Knoxville, working with clients nationwide.
 
 ### Case Studies | Smoky Mountain CPAs
 https://smokymtncpas.com/case-studies/
@@ -357,7 +357,7 @@ Closing costs, furnishing, startup costs, when cost segregation can make sense, 
 
 ### Cost Segregation for Cabins and Short-Term Rentals
 https://smokymtncpas.com/learning-center/cost-segregation-for-cabins/
-What a study is, the 5-, 7-, 15-, and 39-year classes, bonus depreciation (confirm the year's rate), Form 3115, recapture, and a hypothetical process example. The firm does not perform the engineering study.
+What a study is, the 5-, 7-, 15-, and 39-year classes, bonus depreciation (confirm the year's rate), Form 3115, recapture, and a hypothetical process example. Most cabin cost segregation studies we run in-house with our software. For larger properties above a certain cost threshold, an engineering-based study is used, and we implement it on the return.
 
 ### The STR Loophole
 https://smokymtncpas.com/learning-center/str-loophole/
@@ -503,3 +503,15 @@ A 1099-K reports gross payments, not profit. Reconcile payouts, host fees, refun
 ## Contact
 Email: brooks@smokymountaincpas.com
 Get an instant quote: https://form.typeform.com/to/F0QnXGSn
+
+### Real Estate Investor Bookkeeping
+https://smokymtncpas.com/learning-center/real-estate-bookkeeping/
+CPA-reviewed monthly bookkeeping for real estate investors, with property-level results.
+
+### Shopify Sales Tax Filing
+https://smokymtncpas.com/learning-center/shopify-sales-tax-filing/
+How a Shopify seller registers, files, and reconciles sales tax.
+
+### Ecommerce Sales Tax Reconciliation
+https://smokymtncpas.com/learning-center/sales-tax-reconciliation/
+A monthly check that collected, reported, and remitted sales tax match.
