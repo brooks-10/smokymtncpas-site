@@ -1,5 +1,5 @@
 /* Smoky Mountain CPAs - site.js (v4)
-   Vanilla JS, no framework, no build step, one file. Three small jobs:
+   Vanilla JS, no framework, no build step, one file. Four small jobs:
      1. Mobile nav toggle (moved here from the old per-page inline script).
      2. Header scroll behavior - adds a shrink+shadow class past a small
         scroll threshold. Pure class toggling; all the actual look lives
@@ -9,6 +9,9 @@
         has prefers-reduced-motion set, or when IntersectionObserver isn't
         available - content simply renders in its final state, no motion,
         no penalty.
+     4. First-touch UTM capture, then stamp those values onto instant-quote
+        Typeform links as hidden-field hash params. Href only; the
+        generate_lead click listener stays on the same anchors.
 */
 (function () {
   "use strict";
@@ -76,10 +79,141 @@
     });
   }
 
+  // First non-empty value in the session wins. A later hit, including an
+  // empty one, does not replace it. landing_page is the first path only.
+  var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  var HIDDEN_FIELDS = UTM_KEYS.concat(["landing_page"]);
+  var QUOTE_HOST = "form.typeform.com";
+  var QUOTE_PATH = "/to/F0QnXGSn";
+
+  function storageGet(key) {
+    try {
+      return sessionStorage.getItem(key);
+    } catch (err) {
+      return null;
+    }
+  }
+
+  function storageSet(key, value) {
+    try {
+      sessionStorage.setItem(key, value);
+    } catch (err) {}
+  }
+
+  function safeDecode(value) {
+    try {
+      return decodeURIComponent(String(value).replace(/\+/g, " "));
+    } catch (err) {
+      return String(value);
+    }
+  }
+
+  function captureFirstTouch() {
+    var params;
+    try {
+      params = new URLSearchParams(window.location.search);
+    } catch (err) {
+      params = null;
+    }
+    if (params) {
+      UTM_KEYS.forEach(function (key) {
+        var incoming = params.get(key);
+        if (incoming == null) return;
+        incoming = String(incoming).trim();
+        if (!incoming) return;
+        if (storageGet(key)) return;
+        storageSet(key, incoming);
+      });
+    }
+    if (!storageGet("landing_page")) {
+      storageSet("landing_page", window.location.pathname || "/");
+    }
+  }
+
+  function isQuoteUrl(href) {
+    try {
+      var url = new URL(href, window.location.href);
+      var path = url.pathname.replace(/\/+$/, "");
+      return url.hostname.toLowerCase() === QUOTE_HOST && path === QUOTE_PATH;
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function parseHash(hash) {
+    var raw = hash.charAt(0) === "#" ? hash.slice(1) : hash;
+    var pairs = [];
+    if (!raw) return pairs;
+    raw.split("&").forEach(function (part) {
+      if (!part) return;
+      var eq = part.indexOf("=");
+      if (eq === -1) {
+        pairs.push({ key: safeDecode(part), value: "", bare: true });
+        return;
+      }
+      pairs.push({
+        key: safeDecode(part.slice(0, eq)),
+        value: safeDecode(part.slice(eq + 1)),
+        bare: false
+      });
+    });
+    return pairs;
+  }
+
+  function stampQuoteHref(href) {
+    var hashIndex = href.indexOf("#");
+    var before = hashIndex === -1 ? href : href.slice(0, hashIndex);
+    var pairs = parseHash(hashIndex === -1 ? "" : href.slice(hashIndex));
+    var stored = {};
+    HIDDEN_FIELDS.forEach(function (key) {
+      var value = storageGet(key);
+      if (value) stored[key] = value;
+    });
+
+    HIDDEN_FIELDS.forEach(function (key) {
+      if (!stored[key]) return;
+      var slot = -1;
+      for (var i = 0; i < pairs.length; i++) {
+        if (pairs[i].key !== key) continue;
+        if (pairs[i].value) return;
+        if (slot === -1) slot = i;
+      }
+      if (slot === -1) {
+        pairs.push({ key: key, value: stored[key], bare: false });
+      } else {
+        pairs[slot].value = stored[key];
+        pairs[slot].bare = false;
+      }
+    });
+
+    var parts = [];
+    pairs.forEach(function (pair) {
+      if (pair.bare && !pair.value) {
+        parts.push(encodeURIComponent(pair.key));
+        return;
+      }
+      if (!pair.value) return;
+      parts.push(encodeURIComponent(pair.key) + "=" + encodeURIComponent(pair.value));
+    });
+    return parts.length ? before + "#" + parts.join("&") : before;
+  }
+
+  function initQuoteAttribution() {
+    captureFirstTouch();
+    var links = document.querySelectorAll('a[href*="form.typeform.com/to/F0QnXGSn"]');
+    links.forEach(function (link) {
+      var href = link.getAttribute("href");
+      if (!href || !isQuoteUrl(href)) return;
+      var next = stampQuoteHref(href);
+      if (next !== href) link.setAttribute("href", next);
+    });
+  }
+
   function init() {
     initNavToggle();
     initHeaderScroll();
     initReveal();
+    initQuoteAttribution();
   }
 
   if (document.readyState === "loading") {
