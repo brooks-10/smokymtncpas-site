@@ -17,7 +17,8 @@
 - An optional Profit First cash system (pay yourself first): income is split into set percentages the moment it lands, so profit, owner pay and taxes are set aside before spending.
 - Fractional CFO and advisory for owners who need more than the books and the tax return: acquisitions (buying a business), exit planning (selling a business), and equity and compensation. This is part-time or project CFO help, not a full-time hire, and not a replacement for the CPA work.
 - We do not provide audit or attest services.
-- In-house cost segregation studies for most cabins, using cost segregation software. For larger properties above a certain cost threshold, an engineering-based study is used, and we implement it on the return, including first-year depreciation and the depreciation schedules. No fee or savings figure is quoted here.
+- In-house cost segregation studies for most cabins, using cost segregation software. For larger properties above a certain cost threshold, an engineering-based study is used, and we implement it on the return, including first-year depreciation and the depreciation schedules. No fee or savings figure is quoted here. Service page: https://smokymtncpas.com/cost-segregation-smoky-mountain-cabins/
+- Lodging and sales tax filing for Smoky Mountain cabin owners: register the accounts, file the Tennessee sales tax and local lodging tax the owner still owes after Airbnb or Vrbo, and reconcile platform reports. Rates on that page are limited to figures already on the lodging-tax guides. Service page: https://smokymtncpas.com/cabin-lodging-tax-filing/
 
 ## Who we serve
 - Shopify and ecommerce sellers (payout reconciliation, multi channel sales, marketplace sales tax)
@@ -79,6 +80,8 @@ Tab Statum, CFO, brings 13 years of CFO experience, including 200+ acquisitions.
 - Sevierville cabin bookkeeping and tax: https://smokymtncpas.com/sevierville-short-term-rental-cpa/
 
 - Cabin bookkeeping, separate books and payout reconciliation for each cabin: https://smokymtncpas.com/cabin-bookkeeping/
+- Cost segregation studies for Smoky Mountain cabins (Gatlinburg, Pigeon Forge, Sevierville, Wears Valley, Townsend, and Sevier County): https://smokymtncpas.com/cost-segregation-smoky-mountain-cabins/ Most studies are done in-house with cost segregation software. Only properties above a certain value need a full engineering study, which the firm then implements on the return. No dollar threshold, fee, or savings figure is stated.
+- Cabin lodging and sales tax filing for Smoky Mountain cabin owners: https://smokymtncpas.com/cabin-lodging-tax-filing/ Register, file the returns the owner still owes, and reconcile Airbnb and Vrbo reports. Gatlinburg 3%, Pigeon Forge 2.5%, Sevierville 3%, Sevier County 3% outside those city limits. Townsend's rate is not stated. Confirm before you remit.
 - Out-of-state Smoky Mountain cabin owners: https://smokymtncpas.com/out-of-state-cabin-owners/
 - Short-term rental FAQ: https://smokymtncpas.com/short-term-rental-faq/
 - Wears Valley cabins (Sevier County, unincorporated): https://smokymtncpas.com/wears-valley-short-term-rental-cpa/
