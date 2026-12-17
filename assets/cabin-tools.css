@@ -16,8 +16,14 @@
 .town-map{background:var(--paper);border-radius:16px;overflow:hidden;}
 .town-map svg{display:block;width:100%;height:auto;}
 .town-map a{cursor:pointer;}
-.town-map a:focus{outline:3px solid var(--pine);outline-offset:2px;}
-.town-map a:hover circle{fill:#3E7A60;}
+.town-map a:focus{outline:none;}
+.town-map a:focus-visible .pin-shape{outline:3px solid var(--maple-ink);outline-offset:3px;}
+.town-map .pin-shape{transition:transform .16s ease;transform-box:fill-box;transform-origin:50% 100%;}
+.town-map a:hover .pin-shape,
+.town-map a:focus .pin-shape{transform:translateY(-8px);}
+.town-map a text{font-weight:600;}
+.town-map a:hover text,
+.town-map a:focus text{fill:var(--maple-ink);}
 .quiz-progress{font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:var(--pine);margin-bottom:8px;}
 .quiz-options{display:grid;gap:10px;margin-top:16px;}
 .quiz-options button{text-align:left;font:inherit;color:var(--ink);background:#fff;border:1px solid rgba(31,42,36,.2);border-radius:10px;padding:14px 16px;cursor:pointer;}
