@@ -190,6 +190,10 @@ ul,ol{margin:0 0 1.15em;padding-left:1.3em;}
 li{margin-bottom:.5em;}
 article p,article li,.prose p,.prose li{max-width:70ch;}
 
+/* Sticky header is about 72px. Keep in-page anchors below it. */
+html{scroll-padding-top:96px;}
+[id]{scroll-margin-top:96px;}
+
 /* Header */
 .site-header{
   background:rgba(250,246,238,.82);
@@ -211,7 +215,7 @@ article p,article li,.prose p,.prose li{max-width:70ch;}
   color:var(--ink);text-decoration:none;white-space:nowrap;line-height:44px;
 }
 .brand:hover{color:var(--maple-deep);}
-.site-nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+.site-nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
 .site-nav a{
   color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;
 }
@@ -228,7 +232,7 @@ article p,article li,.prose p,.prose li{max-width:70ch;}
 }
 .btn-nav{min-height:44px;display:inline-flex;align-items:center;}
 
-@media (max-width:820px){
+@media (max-width:1079px){
   .site-nav{
     display:none;flex-direction:column;align-items:stretch;
     position:absolute;top:100%;left:0;right:0;background:var(--paper);
@@ -251,7 +255,8 @@ article p,article li,.prose p,.prose li{max-width:70ch;}
 .nav-dropdown summary::after{content:"\25BE";font-size:11px;}
 .nav-dropdown[open] summary::after{content:"\25B4";}
 .nav-dropdown .dropdown-panel{display:flex;flex-direction:column;}
-@media (min-width:821px){
+@media (min-width:1080px){
+  .site-nav a,.nav-dropdown summary{white-space:nowrap;}
   .nav-dropdown summary{min-height:44px;}
   .nav-dropdown .dropdown-panel{
     position:absolute;top:100%;left:0;background:var(--paper);
@@ -261,7 +266,7 @@ article p,article li,.prose p,.prose li{max-width:70ch;}
   .nav-dropdown .dropdown-panel a{padding:9px 10px;border-radius:4px;white-space:nowrap;}
   .nav-dropdown .dropdown-panel a:hover{background:var(--mist);}
 }
-@media (max-width:820px){
+@media (max-width:1079px){
   .nav-dropdown summary{padding:12px 0;min-height:44px;}
   .nav-dropdown .dropdown-panel{padding:0 0 4px 16px;}
   .nav-dropdown .dropdown-panel a{padding:10px 0;min-height:44px;}
