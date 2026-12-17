@@ -1,0 +1,33 @@
+/* Cabin tools: calculator, town map, service quiz, deadline calendar.
+   Uses the site palette. No extra fonts or libraries. */
+.tool-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;}
+.tool-panel{background:#fff;border:1px solid rgba(31,42,36,.12);border-radius:14px;padding:22px;}
+.tool-form label{display:block;font-weight:600;margin:14px 0 6px;}
+.tool-form select,.tool-form input{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid rgba(31,42,36,.25);border-radius:8px;padding:12px 14px;}
+.tool-form .btn{margin-top:18px;}
+.tool-note{font-size:.92rem;color:var(--muted);}
+.tool-result{margin-top:8px;}
+.tool-result dl{margin:0;}
+.tool-result div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(31,42,36,.1);}
+.tool-result dt{font-weight:500;}
+.tool-result dd{margin:0;font-variant-numeric:tabular-nums;}
+.tool-total{font-weight:700;}
+.tool-warn{background:#F4EFE4;border-left:3px solid var(--pine);padding:12px 14px;margin:16px 0;}
+.town-map{background:var(--paper);border-radius:16px;overflow:hidden;}
+.town-map svg{display:block;width:100%;height:auto;}
+.town-map a{cursor:pointer;}
+.town-map a:focus{outline:3px solid var(--pine);outline-offset:2px;}
+.town-map a:hover circle{fill:#3E7A60;}
+.quiz-progress{font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:var(--pine);margin-bottom:8px;}
+.quiz-options{display:grid;gap:10px;margin-top:16px;}
+.quiz-options button{text-align:left;font:inherit;color:var(--ink);background:#fff;border:1px solid rgba(31,42,36,.2);border-radius:10px;padding:14px 16px;cursor:pointer;}
+.quiz-options button:hover,.quiz-options button:focus{border-color:var(--pine);background:#F4EFE4;}
+#quiz-again{background:none;border:0;padding:8px 0;color:var(--pine);font:inherit;font-weight:600;cursor:pointer;}
+.deadline-list{display:grid;gap:14px;}
+.deadline{display:grid;grid-template-columns:120px 1fr;gap:16px;background:#fff;border:1px solid rgba(31,42,36,.12);border-radius:12px;padding:16px 18px;}
+.countdown{font-family:Spectral,Georgia,serif;font-size:1.35rem;line-height:1.2;color:var(--pine);}
+.countdown small{display:block;font-family:"IBM Plex Sans",sans-serif;font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);}
+@media(max-width:720px){
+  .tool-layout{grid-template-columns:1fr;}
+  .deadline{grid-template-columns:1fr;gap:6px;}
+}
