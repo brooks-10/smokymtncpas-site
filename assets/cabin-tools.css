@@ -1,4 +1,4 @@
-/* Cabin tools: calculator, town map, service quiz, deadline calendar.
+/* Cabin tools: tax calculator and deadline calendar.
    Uses the site palette. No extra fonts or libraries. */
 .tool-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;}
 .tool-panel{background:#fff;border:1px solid rgba(31,42,36,.12);border-radius:14px;padding:22px;}
@@ -13,22 +13,6 @@
 .tool-result dd{margin:0;font-variant-numeric:tabular-nums;}
 .tool-total{font-weight:700;}
 .tool-warn{background:#F4EFE4;border-left:3px solid var(--pine);padding:12px 14px;margin:16px 0;}
-.town-map{background:var(--paper);border-radius:16px;overflow:hidden;}
-.town-map svg{display:block;width:100%;height:auto;}
-.town-map a{cursor:pointer;}
-.town-map a:focus{outline:none;}
-.town-map a:focus-visible .pin-shape{outline:3px solid var(--maple-ink);outline-offset:3px;}
-.town-map .pin-shape{transition:transform .16s ease;transform-box:fill-box;transform-origin:50% 100%;}
-.town-map a:hover .pin-shape,
-.town-map a:focus .pin-shape{transform:translateY(-8px);}
-.town-map a text{font-weight:600;}
-.town-map a:hover text,
-.town-map a:focus text{fill:var(--maple-ink);}
-.quiz-progress{font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:var(--pine);margin-bottom:8px;}
-.quiz-options{display:grid;gap:10px;margin-top:16px;}
-.quiz-options button{text-align:left;font:inherit;color:var(--ink);background:#fff;border:1px solid rgba(31,42,36,.2);border-radius:10px;padding:14px 16px;cursor:pointer;}
-.quiz-options button:hover,.quiz-options button:focus{border-color:var(--pine);background:#F4EFE4;}
-#quiz-again{background:none;border:0;padding:8px 0;color:var(--pine);font:inherit;font-weight:600;cursor:pointer;}
 .deadline-list{display:grid;gap:14px;}
 .deadline{display:grid;grid-template-columns:120px 1fr;gap:16px;background:#fff;border:1px solid rgba(31,42,36,.12);border-radius:12px;padding:16px 18px;}
 .countdown{font-family:Spectral,Georgia,serif;font-size:1.35rem;line-height:1.2;color:var(--pine);}
