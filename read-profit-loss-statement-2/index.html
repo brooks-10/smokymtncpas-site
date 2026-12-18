@@ -8,10 +8,12 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-2G7BW0Y1GE');
+  gtag('config', 'AW-16846812076');
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('a[href*="form.typeform.com/to/F0QnXGSn"]').forEach(function (a) {
       a.addEventListener('click', function () {
         (typeof fbq === 'function') && fbq('track', 'Lead'); gtag('event', 'generate_lead', {lead_type: 'instant_quote_click'});
+        gtag('event', 'conversion', {'send_to': 'AW-16846812076/-ww6CN6auM8dEKznl-E-'});
       });
     });
     document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
