@@ -628,6 +628,7 @@ article{max-width:760px;margin:0 auto;padding:48px 24px;box-sizing:content-box;}
   gap:var(--sp-5);align-items:center;text-align:left;
 }
 .hero-copy .eyebrow{margin-bottom:var(--sp-2);}
+.hero-copy h1{font-size:clamp(2.15rem,4.6vw,3.5rem);line-height:1.12;}
 .hero-trustline{
   display:flex;gap:var(--sp-1) var(--sp-3);flex-wrap:wrap;margin-top:var(--sp-3);
   font-size:14px;color:#cfd9cf;list-style:none;padding:0;
