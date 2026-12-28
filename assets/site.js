@@ -9,9 +9,9 @@
         has prefers-reduced-motion set, or when IntersectionObserver isn't
         available - content simply renders in its final state, no motion,
         no penalty.
-     4. First-touch UTM capture, then stamp those values onto instant-quote
-        Typeform links as hidden-field hash params. Href only; the
-        generate_lead click listener stays on the same anchors.
+     4. First-touch UTM and gclid capture, then stamp those values onto
+        instant-quote Typeform links as hidden-field hash params. Href only;
+        the generate_lead click listener stays on the same anchors.
 */
 (function () {
   "use strict";
@@ -82,7 +82,8 @@
   // First non-empty value in the session wins. A later hit, including an
   // empty one, does not replace it. landing_page is the first path only.
   var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
-  var HIDDEN_FIELDS = UTM_KEYS.concat(["landing_page"]);
+  var ATTRIBUTION_KEYS = UTM_KEYS.concat(["gclid"]);
+  var HIDDEN_FIELDS = ATTRIBUTION_KEYS.concat(["landing_page"]);
   var QUOTE_HOST = "form.typeform.com";
   var QUOTE_PATH = "/to/F0QnXGSn";
 
@@ -116,7 +117,7 @@
       params = null;
     }
     if (params) {
-      UTM_KEYS.forEach(function (key) {
+      ATTRIBUTION_KEYS.forEach(function (key) {
         var incoming = params.get(key);
         if (incoming == null) return;
         incoming = String(incoming).trim();
