@@ -259,9 +259,9 @@ html{scroll-padding-top:96px;}
   .site-header .wrap{max-width:none;width:100%;padding:0 16px;}
   .header-inner{gap:12px;}
   .brand{font-size:18px;}
-  .site-nav{flex-wrap:nowrap;gap:6px;min-width:0;}
+  .site-nav{flex-wrap:nowrap;gap:10px;min-width:0;}
   .site-nav a,.nav-dropdown summary{white-space:nowrap;font-size:13px;}
-  .btn-nav{padding:8px 12px;font-size:13px !important;}
+  .btn-nav{padding:9px 14px;font-size:13px !important;}
   .nav-dropdown summary{min-height:44px;}
   .nav-dropdown .dropdown-panel{
     position:absolute;top:100%;left:0;background:var(--paper);
@@ -532,6 +532,11 @@ blockquote{
 .contact-bar a:focus-visible{outline:2px solid var(--brass-light);outline-offset:2px;}
 .contact-bar .contact-bar-book{background:var(--maple-deep);}
 .contact-bar .contact-bar-book:hover,.contact-bar .contact-bar-book:focus-visible{background:var(--maple-ink);}
+@media (min-width:721px){
+  /* Desktop already has Get an Instant Quote in the header. The floating
+     button sat over card text at 1280px, so it stays off on wide screens. */
+  .contact-bar{display:none;}
+}
 @media (max-width:720px){
   .contact-bar{
     left:16px;right:16px;bottom:12px;
