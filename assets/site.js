@@ -210,11 +210,34 @@
     });
   }
 
+  function initStickyQuoteBar() {
+    var bar = document.querySelector(".contact-bar");
+    if (!bar) return;
+    var mq = window.matchMedia("(max-width:720px)");
+    function update() {
+      if (!mq.matches) {
+        bar.classList.add("is-visible");
+        return;
+      }
+      var heroBtn = document.querySelector(".hero a[href*='form.typeform.com/to/F0QnXGSn'], main a.btn[href*='form.typeform.com/to/F0QnXGSn']");
+      var pastHero = window.scrollY > 220;
+      if (heroBtn) {
+        var rect = heroBtn.getBoundingClientRect();
+        pastHero = rect.bottom < 0 || window.scrollY > 220;
+      }
+      bar.classList.toggle("is-visible", pastHero);
+    }
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+  }
+
   function init() {
     initNavToggle();
     initHeaderScroll();
     initReveal();
     initQuoteAttribution();
+    initStickyQuoteBar();
   }
 
   if (document.readyState === "loading") {
